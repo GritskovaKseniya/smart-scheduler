@@ -1,0 +1,5 @@
+FastAPI==0.78.0
+Uvicorn==0.18.2
+Pydantic==1.9.0
+SQLAlchemy==1.4.36
+Psycopg2-binary==2.9.3

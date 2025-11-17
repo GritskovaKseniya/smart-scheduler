@@ -1,0 +1,5 @@
+FastAPI
+Uvicorn
+Pydantic
+SQLAlchemy
+Psycopg2-binary
